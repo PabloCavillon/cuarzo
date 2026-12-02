@@ -7,3 +7,6 @@ export const whatsappUrl = (message: string) => `${WHATSAPP_URL}?text=${encodeUR
 
 // Fired by a service card, so the form can start the message with that service.
 export const SERVICE_EVENT = "cuarzo:service";
+
+// El SaaS vive en su propia web. Cuando tenga dirección, se pone acá y el bloque de Productos pasa a enlazarla.
+export const PRODUCT_URL: string | null = "https://stock.cuarzostudio.com";

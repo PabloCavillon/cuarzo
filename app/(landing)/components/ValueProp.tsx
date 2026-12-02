@@ -8,22 +8,25 @@ export default function ValueProp() {
   return (
     <section id="propuesta" className="layer scroll-mt-16">
       <div className="section">
-        <h2 className="title" data-reveal>{t.values.heading}</h2>
-        <p className="ink-2 text-lg mt-4 max-w-[56ch] text-pretty" data-reveal>{t.values.description}</p>
+        <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-6 lg:gap-16">
+          <h2 className="title" data-reveal>{t.values.heading}</h2>
+          <p className="ink-2 text-lg max-w-[48ch] lg:pt-3" data-reveal>{t.values.description}</p>
+        </div>
 
-        <ol className="pipeline loops mt-12 lg:mt-16" data-reveal>
+        <ol className="pipeline loops mt-14 lg:mt-20" data-reveal>
           {t.values.steps.map((step, i) => (
             <li key={step} className="pipeline-step">
               <span className="pipeline-node" style={{ animationDelay: `${i * 0.75}s` }} />
-              <span className="subtitle">{step}</span>
+              <span className="mono ink-2 block">{String(i + 1).padStart(2, "0")}</span>
+              <span className="subtitle-lg block mt-1">{step}</span>
             </li>
           ))}
         </ol>
 
-        <div className="grid sm:grid-cols-2 gap-4 mt-10 lg:mt-14">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-8 mt-16 lg:mt-24">
           {t.values.items.map((v) => (
-            <div key={v.title} data-reveal className="glass lit p-5">
-              <h3 className="subtitle mb-2">{v.title}</h3>
+            <div key={v.title} data-reveal className="border-t border-(--wire) pt-5">
+              <h3 className="font-medium text-base mb-2">{v.title}</h3>
               <p className="ink-2">{v.description}</p>
             </div>
           ))}

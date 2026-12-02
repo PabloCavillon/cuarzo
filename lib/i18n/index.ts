@@ -16,6 +16,7 @@ export type T = {
     error: { title: string; description: string; retry: string; id: string };
   };
   hero: {
+    eyebrow: string;
     heading1: string; heading2: string; heading3: string;
     description: string; ctaPrimary: string;
     order: { title: string; steps: string[]; done: string };
@@ -62,6 +63,11 @@ export type T = {
     items: { title: string; description: string; tags: string[] }[];
   };
   whyCuarzo: { heading: string; body1: string; body2: string; closing: string };
+  products: {
+    heading: string; description: string;
+    soon: string; visit: string;
+    item: { name: string; description: string };
+  };
 };
 
 const es: T = {
@@ -90,6 +96,7 @@ const es: T = {
     heading3: "negocio",
     description: "Desarrollamos tiendas online, sistemas de gestión, integraciones y automatizaciones para PYMEs argentinas. De la primera charla a tu sistema funcionando.",
     ctaPrimary: "Contanos tu proyecto",
+    eyebrow: "Estudio de software · Mendoza, Argentina",
     order: { title: "Pedido nuevo", steps: ["Pago recibido", "Envío generado", "Stock actualizado"], done: "Todo en orden" }
   },
   ticker: ["Tiendas online", "Mercado Pago", "Andreani", "Stock", "Clientes", "Órdenes de trabajo", "Reportes", "Identidad gráfica"],
@@ -215,6 +222,13 @@ const es: T = {
     body2: "Así pensamos nuestro trabajo. La tienda que cobra sola, el sistema que ordena tu operación, la automatización que te saca una tarea repetida. No lo ves hasta que no está. Y cuando está, todo funciona.",
     closing: "La base invisible que sostiene tu negocio."
   },
+  products: {
+    heading: "También hacemos productos",
+    description: "Además de proyectos a medida, armamos herramientas listas para usar. Cada una tiene su propia web.",
+    soon: "Próximamente",
+    visit: "Conocerlo",
+    item: { name: "Citrino", description: "Control de stock por producto y variante, con aviso cuando algo se está por terminar. Listo para usar, sin desarrollo a medida." }
+  },
   customWork: {
     heading: "¿Necesitás algo específico?",
     description: "También trabajamos en proyectos puntuales. Si tenés una necesidad concreta, hablemos.",
@@ -276,6 +290,7 @@ const en: T = {
     heading3: "business",
     description: "We build online stores, management systems, integrations and automations for small businesses in Argentina. From the first conversation to your system up and running.",
     ctaPrimary: "Tell us about your project",
+    eyebrow: "Software studio · Mendoza, Argentina",
     order: { title: "New order", steps: ["Payment received", "Shipment created", "Stock updated"], done: "All set" }
   },
   ticker: ["Online stores", "Mercado Pago", "Andreani", "Inventory", "Customers", "Work orders", "Reports", "Graphic identity"],
@@ -401,6 +416,13 @@ const en: T = {
     body2: "That's how we think about our work. The store that takes payments on its own, the system that keeps your operation in order, the automation that removes a repetitive task. You don't see it until it's gone. And when it's there, everything works.",
     closing: "The invisible foundation that holds up your business."
   },
+  products: {
+    heading: "We also build products",
+    description: "Besides custom projects, we build ready-to-use tools. Each one has its own website.",
+    soon: "Coming soon",
+    visit: "Learn more",
+    item: { name: "Citrino", description: "Stock control by product and variant, with an alert when something is running low. Ready to use, no custom development." }
+  },
   customWork: {
     heading: "Need something specific?",
     description: "We also take on one-off projects. If you have a concrete need, let's talk.",
@@ -462,6 +484,7 @@ const pt: T = {
     heading3: "negócio",
     description: "Desenvolvemos lojas online, sistemas de gestão, integrações e automações para pequenas empresas na Argentina. Da primeira conversa ao seu sistema funcionando.",
     ctaPrimary: "Conte seu projeto",
+    eyebrow: "Estúdio de software · Mendoza, Argentina",
     order: { title: "Novo pedido", steps: ["Pagamento recebido", "Envio gerado", "Estoque atualizado"], done: "Tudo certo" }
   },
   ticker: ["Lojas online", "Mercado Pago", "Andreani", "Estoque", "Clientes", "Ordens de serviço", "Relatórios", "Identidade gráfica"],
@@ -586,6 +609,13 @@ const pt: T = {
     body1: "O quartzo está em todos os dispositivos que você usa: no seu celular, no seu computador, no relógio do seu pulso. É o mineral que sincroniza a tecnologia moderna: invisível, preciso, indispensável.",
     body2: "É assim que pensamos nosso trabalho. A loja que recebe sozinha, o sistema que organiza sua operação, a automação que tira uma tarefa repetitiva. Você não vê até que falte. E quando está lá, tudo funciona.",
     closing: "A base invisível que sustenta seu negócio."
+  },
+  products: {
+    heading: "Também fazemos produtos",
+    description: "Além de projetos sob medida, criamos ferramentas prontas para usar. Cada uma tem seu próprio site.",
+    soon: "Em breve",
+    visit: "Conhecer",
+    item: { name: "Citrino", description: "Controle de estoque por produto e variação, com aviso quando algo está acabando. Pronto para usar, sem desenvolvimento sob medida." }
   },
   customWork: {
     heading: "Precisa de algo específico?",
