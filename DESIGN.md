@@ -118,13 +118,13 @@ typography:
   cv-display:
     fontFamily: Sora
     fontSize: clamp(2.75rem, 6vw, 4.75rem)
-    fontWeight: '800'
+    fontWeight: '600'
     lineHeight: 1.1
     letterSpacing: -0.04em
   cv-title:
     fontFamily: Sora
     fontSize: clamp(2rem, 3.4vw, 3rem)
-    fontWeight: '700'
+    fontWeight: '600'
     lineHeight: 1.2
     letterSpacing: -0.02em
   cv-subtitle:
@@ -206,7 +206,7 @@ Depth in the design system is established through **Physical Quartz Stratificati
 1. **Base Layer (Substrate):** Solid, light-absorbent obsidian background (`#090B10`).
 2. **Crystalline Paneling (Glassmorphism):** Floating panels and cards are formed by translucent glass sheets (`background: rgba(19, 24, 34, 0.65)` with `backdrop-filter: blur(20px)`). 
 3. **Hairline Precision Borders:** Instead of diffuse drop shadows, boundaries are framed with razor-thin 1px borders (`rgba(255, 255, 255, 0.08)` to `rgba(255, 255, 255, 0.12)`). Active panels receive a top-lit 1px border gradient transitioning from `rgba(56, 189, 248, 0.4)` to `rgba(255, 255, 255, 0.05)`.
-4. **Prismatic Luminescence:** Hero stages and the contact close may carry large soft radial cyan and indigo fields; they stay behind the content and never sit on text. Floating overlays, contextual menus, and focus rings rely on micro-glow diffusions: an ambient shadow tinted with faint chromatic blue (`box-shadow: 0 12px 32px -4px rgba(0, 0, 0, 0.7), 0 0 16px -2px rgba(56, 189, 248, 0.1)`).
+4. **Prismatic Luminescence:** Only the hero stage carries large soft radial cyan and indigo fields, behind the crystal; they stay behind the content and never sit on text. Floating overlays, contextual menus, and focus rings rely on micro-glow diffusions: an ambient shadow tinted with faint chromatic blue (`box-shadow: 0 12px 32px -4px rgba(0, 0, 0, 0.7), 0 0 16px -2px rgba(56, 189, 248, 0.1)`).
 
 ## Shapes
 Shapes are defined by clean architectural lines with subtle edge softening. Using `roundedness: 1` (`4px` base radius), elements present crisp, precision-machined silhouettes reminiscent of high-end hardware enclosures.
@@ -219,7 +219,7 @@ Shapes are defined by clean architectural lines with subtle edge softening. Usin
 ## Components
 
 ### Buttons
-- **Primary:** Solid titanium white fill (`#F8FAFC`) with abyssal black text (`#090B10`), semi-bold. On hover, receives a subtle cyan perimeter glow (`0 0 12px rgba(56, 189, 248, 0.4)`).
+- **Primary:** Solid titanium white fill (`#F8FAFC`) with abyssal black text (`#090B10`), semi-bold. On hover, the fill steps up to pure white (`#FFFFFF`); no glow.
 - **Secondary (Crystalline Glass):** Translucent surface (`rgba(255, 255, 255, 0.04)`), crisp 1px ghost border (`rgba(255, 255, 255, 0.1)`), titanium text (`#CBD5E1`). Hover shifts background to `rgba(255, 255, 255, 0.08)` with text transitioning to white.
 - **Ghost / Tool:** Zero default border or background; text in titanium gray; hovers light up to `rgba(255, 255, 255, 0.06)`.
 
@@ -243,7 +243,7 @@ Shapes are defined by clean architectural lines with subtle edge softening. Usin
 - Hover state highlights the entire row with translucent quartz sheen (`rgba(255, 255, 255, 0.03)`).
 
 ### Specialized Studio Components
-- **Prism Status Beacon:** Pulsing 6px dot surrounded by a chromatic refractive halo to signal compiler, engine, or sync states.
+- **Prism Status Beacon:** 6px cyan dot (`--beacon`). It pulses only where something is actually live, like the availability line in the hero; inside illustrations it stays still.
 - **Command Palette (Spotlight K):** Floating glass slab centered on screen with 32px backdrop blur, titanium search field, and keyboard shortcut glyphs rendered in monospace ghost badges.
 
 ### Dialecto de los CV
@@ -251,11 +251,11 @@ Los CV (`/cv`, `/cv/laura`) son documentos personales: siguen la composición de
 
 **La regla del dialecto acotado.** Lo que sigue es una excepción de los CV. Nada de esto se traslada a la landing, y los CV no agregan colores propios.
 
-- **Tipografía:** Sora para títulos (`cv-display`, `cv-title`, `cv-subtitle`), Geist para el resto. El titular lleva un brillo cian con `filter: drop-shadow`, nunca `text-shadow`, que la máscara de entrada recortaría.
-- **Etiqueta sobre el título:** cada sección abre con una etiqueta cian en mayúsculas (`.eyebrow`, 12 px) sobre un `h2`. La etiqueta es un párrafo; el título es el encabezado.
-- **Botones:** relleno cian `--accent` con texto `--canvas`, 12 px en mayúsculas, radio `cv-control` y brillo tenue también en reposo. El secundario es translúcido con borde interior de 1 px.
+- **Tipografía:** Sora para títulos (`cv-display`, `cv-title`, `cv-subtitle`), Geist para el resto. Peso 600 como máximo, sin cursiva ni brillo en el texto; el rol del titular se distingue por el color `--accent`.
+- **Etiqueta sobre el título:** cada sección abre con una etiqueta cian en minúsculas, sin espaciado extra (`.eyebrow`, 14 px) sobre un `h2`. La etiqueta es un párrafo; el título es el encabezado.
+- **Botones:** relleno cian `--accent` con texto `--canvas`, tamaño de botón de la landing, radio `cv-control` y sin brillo; al pasar el mouse baja apenas la opacidad del relleno. El secundario es translúcido con borde interior de 1 px.
 - **Paneles y campos:** radio `cv-panel` en paneles, marcos y cajas de trabajos; `cv-field` en campos. Los íconos de contacto usan cajas de 16 px de radio.
-- **Marco del cristal:** panel cuadrado con borde cian de 2 px y una flotación lenta, sin movimiento si se pidió reducirlo.
-- **Línea de tiempo:** trazo cian de 1 px con nodos circulares; el primero queda encendido.
+- **Marco del cristal:** panel cuadrado con borde cian de 2 px, quieto: el único movimiento es el del cristal.
+- **Línea de tiempo:** trazo cian de 1 px con nodos circulares; el primero va relleno de cian, sin brillo.
 - **Etiqueta de trabajo:** la pastilla `.cv-tag` es la única pieza totalmente redonda además de los nodos, porque no es un control.
 - **Idioma:** los CV existen solo en español, sea cual sea el idioma elegido en la landing.

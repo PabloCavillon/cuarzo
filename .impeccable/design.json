@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-01T07:00:28.357Z",
+  "generatedAt": "2026-12-02T05:22:59.231Z",
   "title": "Design System: Crystalline Precision",
   "extensions": {
     "colorMeta": {
@@ -770,11 +770,6 @@
     },
     "shadows": [
       {
-        "name": "button-glow",
-        "value": "0 0 12px rgba(56, 189, 248, 0.4)",
-        "purpose": "Cyan perimeter glow on primary button hover."
-      },
-      {
         "name": "ghost-border",
         "value": "inset 0 0 0 1px rgba(255, 255, 255, 0.1)",
         "purpose": "Hairline border of the quiet button."
@@ -793,11 +788,6 @@
         "name": "beacon-halo",
         "value": "0 0 0 0.5rem rgba(0, 240, 255, 0)",
         "purpose": "End state of the beacon ping, expanding from a 50% cyan ring."
-      },
-      {
-        "name": "cv-button-glow",
-        "value": "0 0 20px rgb(var(--accent-rgb) / 0.2)",
-        "purpose": "Brillo en reposo del botón principal de los CV."
       }
     ],
     "motion": [
@@ -809,7 +799,7 @@
       {
         "name": "state-control",
         "value": "150ms ease-out",
-        "purpose": "Button color and glow changes."
+        "purpose": "Button color changes."
       },
       {
         "name": "state-panel",
@@ -880,9 +870,9 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "btn",
-      "description": "The main action: solid titanium white with a cyan perimeter glow on hover.",
+      "description": "The main action: solid titanium white that steps up to pure white on hover.",
       "html": "<div class=\"ds-btn-stage\"><a class=\"ds-btn\" href=\"#\">Contanos tu proyecto</a></div>",
-      "css": ".ds-btn-stage{padding:1.5rem;background:#090b10;color:#f8fafc;font:400 .9375rem/1.375rem Geist,system-ui,sans-serif}.ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.5rem 1.25rem;border:0;border-radius:.25rem;background:#f8fafc;color:#090b10;font:600 .9375rem/1.375rem Geist,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background-color 150ms ease-out,color 150ms ease-out,box-shadow 150ms ease-out}.ds-btn:hover{box-shadow:0 0 12px rgba(56,189,248,.4)}.ds-btn:focus-visible{outline:2px solid #38bdf8;outline-offset:2px}.ds-btn:disabled{opacity:.6;cursor:not-allowed}@media (prefers-reduced-motion:reduce){.ds-btn{transition:none}}"
+      "css": ".ds-btn-stage{padding:1.5rem;background:#090b10;color:#f8fafc;font:400 .9375rem/1.375rem Geist,system-ui,sans-serif}.ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.5rem 1.25rem;border:0;border-radius:.25rem;background:#f8fafc;color:#090b10;font:600 .9375rem/1.375rem Geist,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background-color 150ms ease-out,color 150ms ease-out,box-shadow 150ms ease-out}.ds-btn:hover{background:#fff}.ds-btn:focus-visible{outline:2px solid #38bdf8;outline-offset:2px}.ds-btn:disabled{opacity:.6;cursor:not-allowed}@media (prefers-reduced-motion:reduce){.ds-btn{transition:none}}"
     },
     {
       "name": "Quiet Button",
@@ -953,14 +943,14 @@
       "kind": "button",
       "description": "Acción principal de los CV: relleno cian, mayúsculas y brillo tenue.",
       "html": "<button class=\"ds-cv-btn\">Escribir por WhatsApp</button>",
-      "css": ".ds-cv-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding-inline: 2rem; border: none; border-radius: 0.75rem; background: var(--accent); color: var(--canvas); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; box-shadow: 0 0 20px rgb(var(--accent-rgb) / 0.2); transition: box-shadow 150ms ease-out; } .ds-cv-btn:hover { box-shadow: 0 0 30px rgb(var(--accent-rgb) / 0.4); } .ds-cv-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }"
+      "css": ".ds-cv-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding-inline: 2rem; border: none; border-radius: 0.75rem; background: var(--accent); color: var(--canvas); font-size: 0.9375rem; font-weight: 600; transition: background-color 150ms ease-out; } .ds-cv-btn:hover { background: rgb(var(--accent-rgb) / 0.85); } .ds-cv-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }"
     },
     {
       "name": "CV Section Heading",
       "kind": "custom",
       "description": "Etiqueta cian sobre un título en Sora, solo en los CV.",
       "html": "<div><p class=\"ds-cv-eyebrow\">Herramientas</p><h2 class=\"ds-cv-title\">Tecnologías</h2></div>",
-      "css": ".ds-cv-eyebrow { margin: 0 0 0.5rem; color: var(--accent); font-size: 0.75rem; font-weight: 600; line-height: 1; letter-spacing: 0.2em; text-transform: uppercase; } .ds-cv-title { margin: 0; color: var(--ink); font-weight: 700; font-size: 3rem; line-height: 1.2; letter-spacing: -0.02em; }"
+      "css": ".ds-cv-eyebrow { margin: 0 0 0.5rem; color: var(--accent); font-size: 0.875rem; font-weight: 600; line-height: 1.25; } .ds-cv-title { margin: 0; color: var(--ink); font-weight: 600; font-size: 3rem; line-height: 1.2; letter-spacing: -0.02em; }"
     }
   ],
   "narrative": {

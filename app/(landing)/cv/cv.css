@@ -6,16 +6,14 @@
 }
 
 .cv .display {
-  font-weight: 800;
+  font-weight: 600;
   font-size: clamp(2.75rem, 6vw, 4.75rem);
   line-height: 1.1;
   letter-spacing: -0.04em;
-  /* En el h1 y no como text-shadow: la máscara de .rise recortaría el brillo en un rectángulo. */
-  filter: drop-shadow(0 0 30px rgb(var(--accent-rgb) / 0.3));
 }
 
 .cv .title {
-  font-weight: 700;
+  font-weight: 600;
   font-size: clamp(2rem, 3.4vw, 3rem);
   line-height: 1.2;
   letter-spacing: -0.02em;
@@ -27,11 +25,9 @@
   display: block;
   margin-bottom: 0.5rem;
   color: var(--accent);
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   font-weight: 600;
-  line-height: 1;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
+  line-height: 1.25;
 }
 
 .cv .btn {
@@ -40,13 +36,9 @@
   border-radius: 0.75rem;
   background: var(--accent);
   color: var(--canvas);
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  box-shadow: 0 0 20px rgb(var(--accent-rgb) / 0.2);
 }
 
-.cv .btn:hover { box-shadow: 0 0 30px rgb(var(--accent-rgb) / 0.4); }
+.cv .btn:hover { background: rgb(var(--accent-rgb) / 0.85); }
 
 .cv .btn-quiet {
   background: rgba(255, 255, 255, 0.03);
@@ -67,9 +59,7 @@
 
 .cv form label {
   color: var(--ink-2);
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
 }
 
 .cv-frame {
@@ -80,13 +70,10 @@
   border-radius: 1.5rem;
   overflow: hidden;
   background: var(--surface);
-  animation: cv-float 6s ease-in-out infinite;
 }
 
-@keyframes cv-float { 50% { transform: translateY(-1.25rem); } }
-
-.cv-card { transition: box-shadow 200ms ease-out, border-color 200ms ease-out; }
-.cv-card:hover { box-shadow: 0 0 20px rgb(var(--accent-rgb) / 0.15); border-color: rgb(var(--accent-rgb) / 0.25); }
+.cv-card { transition: border-color 200ms ease-out; }
+.cv-card:hover { border-color: rgb(var(--accent-rgb) / 0.25); }
 
 .cv-media {
   position: relative;
@@ -97,7 +84,7 @@
   border: 1px solid var(--line);
   border-radius: 1.5rem;
   overflow: hidden;
-  background: radial-gradient(70% 90% at 50% 40%, rgb(var(--accent-rgb) / 0.14), transparent), var(--surface);
+  background: var(--surface);
 }
 
 .cv-media > :first-child { width: 100%; max-width: 22rem; }
@@ -111,10 +98,8 @@
   border-radius: 999px;
   background: var(--accent);
   color: var(--canvas);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 .cv-timeline {
@@ -141,11 +126,9 @@
 .cv-timeline > li:first-child::before {
   border-color: var(--accent);
   background: var(--accent);
-  box-shadow: 0 0 15px rgb(var(--accent-rgb) / 0.5);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cv-frame { animation: none; }
   .cv-card { transition: none; }
 }
 

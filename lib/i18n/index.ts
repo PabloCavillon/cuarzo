@@ -186,7 +186,7 @@ const es: T = {
     sending: "Enviando...",
     error: "No pudimos enviar tu mensaje. Tu texto sigue acá: probá de nuevo o escribinos por otro medio.",
     success: {
-      heading: "¡Mensaje enviado!",
+      heading: "Mensaje enviado",
       description: "Te respondemos en 24 horas hábiles. Si es urgente, escribinos por WhatsApp.",
     },
   },
@@ -372,7 +372,7 @@ const en: T = {
     sending: "Sending...",
     error: "We couldn't send your message. Your text is still here: try again or reach us another way.",
     success: {
-      heading: "Message sent!",
+      heading: "Message sent",
       description: "We'll reply within 24 business hours. If it's urgent, message us on WhatsApp.",
     },
   },
@@ -558,7 +558,7 @@ const pt: T = {
     sending: "Enviando...",
     error: "Não foi possível enviar sua mensagem. Seu texto continua aqui: tente novamente ou fale conosco por outro meio.",
     success: {
-      heading: "Mensagem enviada!",
+      heading: "Mensagem enviada",
       description: "Respondemos em 24 horas úteis. Se for urgente, fale conosco no WhatsApp.",
     },
   },

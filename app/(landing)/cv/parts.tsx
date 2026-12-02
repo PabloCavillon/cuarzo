@@ -47,7 +47,7 @@ export function CVHero({ role, detail, location, links, children }: {
         <div className="text-center md:text-left">
           <h1 className="display rise">
             <span><span>{first}</span></span>
-            <span><span className="accent italic" style={{ animationDelay: "120ms" }}>{rest.join(" ")}</span></span>
+            <span><span className="accent" style={{ animationDelay: "120ms" }}>{rest.join(" ")}</span></span>
           </h1>
           <p className="ink-2 text-xl lg:text-2xl mt-4 fade-in">{detail}</p>
           <p className="ink-2 mt-3 inline-flex items-center gap-2 fade-in">
@@ -97,7 +97,7 @@ export function CVAbout({ eyebrow, title, stats, children }: {
         <dl className="grid lg:grid-cols-3 gap-3 sm:gap-6 mt-8">
           {stats.map((s) => (
             <div key={s.label} className="glass flex flex-col-reverse text-center p-4 sm:p-6">
-              <dt className="ink-2 text-xs uppercase tracking-widest mt-1">{s.label}</dt>
+              <dt className="ink-2 text-sm mt-1">{s.label}</dt>
               <dd className="subtitle accent">{s.value}</dd>
             </div>
           ))}
@@ -144,7 +144,7 @@ export function CVWork({ id, eyebrow, title, link, children }: {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <CVHeading eyebrow={eyebrow} title={title} />
         {link && (
-          <a href={link.href} {...external} className={`accent text-xs font-semibold uppercase tracking-widest gap-2 ${tap}`}>
+          <a href={link.href} {...external} className={`accent text-sm font-semibold gap-2 ${tap}`}>
             {link.label}
             <ArrowRight className="w-4 h-4" aria-hidden />
           </a>

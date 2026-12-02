@@ -9,7 +9,7 @@ export default function Contact() {
   const t = useT();
 
   return (
-    <section id="contacto" className="layer glow relative overflow-hidden scroll-mt-16">
+    <section id="contacto" className="layer relative overflow-hidden scroll-mt-16">
       <div className="section relative grid lg:grid-cols-2 gap-8">
         <div data-reveal>
           <h2 className="title">{t.contact.heading}</h2>

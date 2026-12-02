@@ -15,7 +15,7 @@ export function CommerceDemo() {
         <div key={step} className="grid grid-cols-[minmax(0,6.5rem)_1fr_auto] items-center gap-3">
           <span className="ink-2">{step}</span>
           <span className="track"><span className="track-fill" style={pulse(`${i * 0.5}s`)} /></span>
-          <span className="beacon" style={pulse(`${i * 0.5}s`)} />
+          <span className="beacon animate-none!" />
         </div>
       ))}
     </div>
